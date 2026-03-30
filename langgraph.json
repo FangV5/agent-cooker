@@ -1,0 +1,7 @@
+{
+    "dependencies": ["."],
+    "graphs": {
+        "agent": "./agent-cooker.py:agent"
+    },
+    "env": ".env"
+}
